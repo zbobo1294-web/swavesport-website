@@ -1,0 +1,8 @@
+# Netlify Redirects
+# For custom domain and HTTPS enforcement
+
+# Redirect non-www to www (or vice versa - choose one)
+# https://swavesport.com/*  https://www.swavesport.com/:splat  301!
+
+# SPA fallback (if needed)
+# /*  /index.html  200
